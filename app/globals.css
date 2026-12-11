@@ -687,6 +687,7 @@ main {
   align-items: baseline;
   gap: 4px 12px;
   margin: 24px 0 10px;
+  padding-top: 10px;
 }
 .pack-section-head:first-of-type {
   margin-top: 0;
