@@ -93,7 +93,7 @@ export default function PackPicker() {
       <div className="home-scroll">
         <div className="home-inner">
           <h1>Choose your packs</h1>
-          <p className="home-sub">Mix practice packs and pick how many questions, or take a full quiz.</p>
+          <p className="home-sub">Mix packs and pick how many questions, or take a quiz. Site built by Gavin Fox.</p>
           <div className="pack-actions">
             <button
               type="button"
