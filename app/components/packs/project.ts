@@ -86,7 +86,7 @@ const pack5: QuizPack = {
       '89%',
       '75%',
       '12%'
-    ], 1),
+    ], 1, {content:{type:'whiteboard',image:'/study.png'}}),
     typed('probability5', 'What is the sum of 5P2 + 8C3?', '5P2 = 20, 8C3 = 56, so the result is 76')
   ]
 }
