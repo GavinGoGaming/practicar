@@ -23,7 +23,7 @@ const modExpression: QuestionGenerator = {
 
 const pack: QuizPack = {
   id: "programming",
-  title: "Java basics",
+  title: "Java (W.I.P)",
   description: "Basic Java questions.",
   icon: "fa-solid fa-code",
   items: [
